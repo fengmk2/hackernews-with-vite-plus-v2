@@ -1,0 +1,25 @@
+{
+  "name": "hackernews",
+  "version": "1.0.0",
+  "description": "Hacker News clone built with vite-plus",
+  "type": "module",
+  "scripts": {
+    "dev": "vite dev",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "vite lint src",
+    "fmt": "vite fmt src"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@types/react": "^19.2.9",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^5.1.2",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3",
+    "typescript": "^5.9.3",
+    "vite-plus": "^0.0.0-ab0b0858cb619f270f5e0a698fea3d6f5622a761"
+  }
+}

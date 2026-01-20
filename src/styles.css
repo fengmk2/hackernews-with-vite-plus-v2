@@ -1,0 +1,194 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Verdana, Geneva, sans-serif;
+  font-size: 13px;
+  background: #f6f6ef;
+}
+
+.header {
+  background: #ff6600;
+  padding: 4px 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.header-logo {
+  border: 1px solid white;
+  padding: 2px 4px;
+  font-weight: bold;
+  color: white;
+}
+
+.header-nav {
+  display: flex;
+  gap: 8px;
+}
+
+.header-nav a {
+  color: black;
+  text-decoration: none;
+}
+
+.header-nav a:hover {
+  text-decoration: underline;
+}
+
+.header-nav a.active {
+  color: white;
+}
+
+.content {
+  padding: 10px 8px;
+  max-width: 85%;
+  margin: 0 auto;
+}
+
+.story-list {
+  list-style: none;
+}
+
+.story-item {
+  display: flex;
+  gap: 4px;
+  margin-bottom: 8px;
+}
+
+.story-rank {
+  color: #828282;
+  min-width: 25px;
+  text-align: right;
+}
+
+.story-content {
+  flex: 1;
+}
+
+.story-title {
+  margin-bottom: 4px;
+}
+
+.story-title a {
+  color: black;
+  text-decoration: none;
+}
+
+.story-title a:visited {
+  color: #828282;
+}
+
+.story-title a:hover {
+  text-decoration: underline;
+}
+
+.story-domain {
+  color: #828282;
+  font-size: 11px;
+}
+
+.story-meta {
+  color: #828282;
+  font-size: 11px;
+}
+
+.story-meta a {
+  color: #828282;
+  text-decoration: none;
+}
+
+.story-meta a:hover {
+  text-decoration: underline;
+}
+
+.loading {
+  text-align: center;
+  padding: 40px;
+  color: #828282;
+}
+
+.error {
+  color: red;
+  padding: 20px;
+  text-align: center;
+}
+
+.pagination {
+  margin-top: 20px;
+  padding: 10px 0;
+  border-top: 1px solid #ff6600;
+}
+
+.pagination a {
+  color: black;
+  text-decoration: none;
+}
+
+.pagination a:hover {
+  text-decoration: underline;
+}
+
+.comment-list {
+  list-style: none;
+}
+
+.comment-item {
+  margin-bottom: 16px;
+  padding-left: 0;
+}
+
+.comment-meta {
+  color: #828282;
+  font-size: 11px;
+  margin-bottom: 4px;
+}
+
+.comment-meta a {
+  color: #828282;
+  text-decoration: none;
+}
+
+.comment-meta a:hover {
+  text-decoration: underline;
+}
+
+.comment-text {
+  color: #000;
+  line-height: 1.4;
+  word-wrap: break-word;
+}
+
+.comment-text p {
+  margin-bottom: 8px;
+}
+
+.comment-text a {
+  color: #000;
+}
+
+.comment-replies {
+  margin-top: 12px;
+  padding-left: 20px;
+  border-left: 1px solid #ddd;
+}
+
+.story-detail {
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+.back-link {
+  display: inline-block;
+  margin-bottom: 10px;
+  color: #828282;
+  text-decoration: none;
+}
+
+.back-link:hover {
+  text-decoration: underline;
+}
